@@ -1,0 +1,23 @@
+# Local development only. Do not use these credentials anywhere else.
+name: ritam
+
+services:
+  database:
+    image: postgis/postgis:17-3.5
+    environment:
+      POSTGRES_DB: ritam_dev
+      POSTGRES_USER: ritam_dev
+      POSTGRES_PASSWORD: ritam_dev_only
+    ports:
+      - "127.0.0.1:5432:5432"
+    volumes:
+      - database-data:/var/lib/postgresql/data
+    healthcheck:
+      # Checking over TCP avoids reporting healthy during first-time initialisation.
+      test: ["CMD-SHELL", "pg_isready -h 127.0.0.1 -U ritam_dev -d ritam_dev"]
+      interval: 5s
+      timeout: 5s
+      retries: 20
+
+volumes:
+  database-data:
