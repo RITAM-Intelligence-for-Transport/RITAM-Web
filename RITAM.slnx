@@ -1,0 +1,15 @@
+<Solution>
+  <Folder Name="/assets/" />
+  <Folder Name="/docs/" />
+  <Folder Name="/src/">
+    <Project Path="src/RITAM.Application/RITAM.Application.csproj" Id="2540db91-16e5-4174-9ef0-9962e1120517" />
+    <Project Path="src/RITAM.Domain/RITAM.Domain.csproj" />
+    <Project Path="src/RITAM.Infrastructure/RITAM.Infrastructure.csproj" />
+    <Project Path="src/RITAM.ML/RITAM.ML.csproj" />
+    <Project Path="src/RITAM.Web/RITAM.Web.csproj" Id="cdbc914f-3ee2-4438-976b-88d087ae151d" />
+    <Project Path="src/RITAM.Worker/RITAM.Worker.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/RITAM.Tests/RITAM.Tests.csproj" />
+  </Folder>
+</Solution>
